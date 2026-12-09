@@ -15,4 +15,4 @@
 - USE RUFF AND TY: fix all ruff and ty problems. Do not change ruff.toml, and do not ignore a problem without discussing it with someone.
 - ASSIGN RESULTS: assign the result of each transformation to a variable. Overwriting the previous version is fine.
 - AVOID NESTING: each line should have one clear purpose.
-- COMPUTE BEFORE USE: do each piece of logic as its own step and assign the result to a variable. Then use the variable where it is needed.
+- GROUP COMPUTATIONS: do each piece of logic as its own step and assign the result to a variable. Group related computations together so they are readable, even if that puts them further from where the results are used.
