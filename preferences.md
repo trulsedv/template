@@ -13,4 +13,4 @@
 - USE UV: use uv to manage packages (uv add, uv sync etc.). Dependencies go in pyproject.toml.
 - USE RUFF AND TY: fix all ruff and ty problems. Do not change ruff.toml, and do not ignore a problem without discussing it with someone.
 - ASSIGN RESULTS: assign the result of each transformation to a variable. Overwriting the previous version is fine.
-- AVOID NESTING: each line has one clear purpose.
+- AVOID NESTING: each line should have one clear purpose.
