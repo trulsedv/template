@@ -17,4 +17,4 @@ ignore = [
 #max-args = 5
 
 [lint.pydocstyle]
-convention = "pep257"
+convention = "numpy"
