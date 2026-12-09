@@ -4,10 +4,11 @@
 - USE MAIN GUARD: modules with a "main" function end with `if __name__ == "__main__": main()`.
 - MINIMAL CODING: do not implement something for the future. If it is not used, remove it. Do not generalize if not needed.
 - NO DEFENSIVE CODING: only add error handling or checks for cases that have happened or are certain to happen.
-- HARDCODE VALUES: do not add arguments, options or config files unless they are needed.
+- HARDCODE VALUES: functions do not take parameters for values that never change. Those values are hardcoded inside the function that uses them.
 - NARROW CHANGES: keep each commit to one feature or fix, so it is easy to review.
 - SKIMMABLE CODING: code should be easy to skim, with simple lines and clearly readable logic.
-- AVOID GLOBAL VARIABLES: constants used in one place are defined where they are used. In small scripts, settings go in main. In larger scripts/apps, or when there are too many inputs, use "settings-functions" that return the settings.
+- SETTINGS: settings used across functions go in main for small scripts, or in a "settings-function" that returns them for larger scripts/apps. No global variables.
+- SCRIPT INPUTS: scripts that people run by hand take no command-line arguments. Settings are edited in main instead.
 - AVOID SHORT FUNCTIONS: very short functions may make the lines where they are used more readable, but they make the file look more complex than it is. When a function is too complex, split it into significant functions, not small ones.
 - FAMILIAR PACKAGES: use familiar packages, such as json, pandas and numpy. Discuss with someone before importing a package that is new to the project.
 - USE UV: use uv to manage packages (uv add, uv sync etc.). Dependencies go in pyproject.toml.
